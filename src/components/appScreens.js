@@ -10,6 +10,7 @@ import valoStorePhone from "../assets/app-screens/valo-phone-store.webp";
 import valoStatsPhone from "../assets/app-screens/valo-phone-stats.webp";
 import valoSkinsPhone from "../assets/app-screens/valo-phone-skins.webp";
 import annotation from "../assets/app-screens/capture-annotation.webp";
+import safari from "../assets/app-screens/capture-safari.webp";
 import clipboard from "../assets/app-screens/capture-clipboard.webp";
 import settings from "../assets/app-screens/capture-settings.webp";
 
@@ -31,5 +32,6 @@ export const VALOTRACKER_VIEWS = [
 export const CAPTURE_VIEWS = [
   { label: "Annotation editor", image: annotation, caption: "Mark up a screenshot, then copy or save it." },
   { label: "Clipboard history", image: clipboard, caption: "Recent copies, one click to copy again." },
+  { label: "Safari video controls", image: safari, caption: "Shortcuts to crop black bars, fill the window and split the screen." },
   { label: "Settings", image: settings, caption: "Permissions, clipboard history and recording options." },
 ];

@@ -52,11 +52,11 @@ function Projects() {
             </div>
             <p id="project-description">
               A native iPhone and Apple Watch workout tracker, built to
-              replace a paid app and used every day at the gym. It logs
-              workouts from templates, shows the rest timer on the lock
-              screen, saves to Apple Health, and keeps history, charts,
-              personal records and weekly, monthly and yearly recaps. Built with Claude Code as
-              the coding agent.
+              replace a paid app I was using every day at the gym to track my
+              workouts and progression. It logs workouts from templates, shows
+              the rest timer on the lock screen, saves to Apple Health, and
+              keeps history, charts, personal records and weekly, monthly and
+              yearly recaps.
             </p>
           </Col>
         </Row>
@@ -93,6 +93,14 @@ function Projects() {
             />
             Git
           </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/claudecode/claudecode-original.svg`}
+              alt="claudecode-icon"
+            />
+            Claude Code
+          </span>
         </Row>
       </Container>
       <Container className="project-container">
@@ -128,7 +136,7 @@ function Projects() {
               and skin collection, and sends a notification when a wishlisted
               skin is in the shop. It installs on a phone as a Progressive Web
               App. The repo includes demo data and a guide for running your
-              own copy. Built with Claude Code as the coding agent.
+              own copy.
             </p>
           </Col>
         </Row>
@@ -181,6 +189,14 @@ function Projects() {
             />
             Vitest
           </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/claudecode/claudecode-original.svg`}
+              alt="claudecode-icon"
+            />
+            Claude Code
+          </span>
         </Row>
       </Container>
       <Container className="project-container">
@@ -212,11 +228,12 @@ function Projects() {
               <AppScreensModal title="Capture +" views={CAPTURE_VIEWS} />
             </div>
             <p id="project-description">
-              A free Mac menu bar app that records the screen, copies
-              screenshots straight to the clipboard, marks them up, and keeps
-              a short clipboard history. Everything stays on the Mac. It is
-              signed and notarized by Apple, and updates itself. Built with Claude Code as the coding
-              agent.
+              A free Mac menu bar app built around the features I wanted on my
+              own Mac. It records the screen with system and microphone audio,
+              copies screenshots straight to the clipboard, marks them up, and
+              keeps a short clipboard history. It also gives a mouse Windows-style scrolling while the trackpad stays natural, and makes
+              Safari videos fill an ultrawide monitor by cropping the black
+              bars or adjusting the zoom.
             </p>
           </Col>
         </Row>
@@ -252,6 +269,14 @@ function Projects() {
               alt="git-icon"
             />
             Git
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/claudecode/claudecode-original.svg`}
+              alt="claudecode-icon"
+            />
+            Claude Code
           </span>
         </Row>
       </Container>

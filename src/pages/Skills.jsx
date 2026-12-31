@@ -30,6 +30,7 @@ const CARDS = [
       { label: "Java", src: devicon("java/java-original") },
       { label: "Python", src: devicon("python/python-original") },
       { label: "SQL", src: sql },
+      { label: "Swift", src: devicon("swift/swift-original") },
     ],
   },
   {
