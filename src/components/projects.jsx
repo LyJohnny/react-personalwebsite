@@ -14,8 +14,8 @@ import google from "../assets/google.svg";
 import flyerscan from "../assets/FlyerScan.webp";
 import gymlog from "../assets/gymlog.webp";
 import valotracker from "../assets/valotracker.svg";
-import captureplus from "../assets/captureplus.webp";
-import { GYMLOG_VIEWS, VALOTRACKER_VIEWS, CAPTURE_VIEWS } from "./appScreens";
+import sidekit from "../assets/sidekit.webp";
+import { GYMLOG_VIEWS, VALOTRACKER_VIEWS, SIDEKIT_VIEWS } from "./appScreens";
 
 const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons";
 
@@ -203,14 +203,14 @@ function Projects() {
         <Row>
           <Col className="logo-container" lg="auto">
             <img
-              src={captureplus}
+              src={sidekit}
               width="100px"
               alt=""
               style={{ borderRadius: "22px" }}
             />
           </Col>
           <Col lg>
-            <b style={{ fontSize: "20px" }}> Capture + </b>
+            <b style={{ fontSize: "20px" }}> Sidekit </b>
             <p id="date" style={{ fontSize: "12px" }}>
               {" "}
               July 2026 - Present{" "}
@@ -218,14 +218,14 @@ function Projects() {
             <div className="project-actions">
               <a
                 className="githubLink"
-                href="https://github.com/LyJohnny/capture-plus"
+                href="https://github.com/LyJohnny/sidekit"
                 target="_blank"
                 rel="noreferrer"
               >
                 <GitHub fontSize="large" style={{ color: "black" }} /> View on
                 GitHub
               </a>
-              <AppScreensModal title="Capture +" views={CAPTURE_VIEWS} />
+              <AppScreensModal title="Sidekit" views={SIDEKIT_VIEWS} />
             </div>
             <p id="project-description">
               A free Mac menu bar app built around the features I wanted on my
