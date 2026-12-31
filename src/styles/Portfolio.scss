@@ -309,6 +309,19 @@ Button#poster-button {
   }
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+
+  // Inside a flex row the link's padding adds height, unlike the inline links on other cards.
+  .githubLink {
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+}
+
 // App screenshot gallery (Stock & Drop Tracker modal)
 .app-screen-group {
   margin-bottom: 1.75em;

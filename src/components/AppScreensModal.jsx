@@ -3,6 +3,7 @@ import Modal from "react-bootstrap/Modal";
 import Button from "react-bootstrap/Button";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
+import PropTypes from "prop-types";
 import "../styles/Portfolio.scss";
 
 import homeDesktop from "../assets/app-screens/home-desktop.jpg";
@@ -54,7 +55,9 @@ const VIEWS = [
   },
 ];
 
-function AppScreensModal() {
+// A view is either a desktop + mobile pair, or a single `image`.
+// Pass `grid` to lay single images out side by side (phone screenshots).
+function AppScreensModal({ title = "OutlierTracker", views = VIEWS, grid = false }) {
   const [show, setShow] = useState(false);
 
   return (
@@ -78,35 +81,58 @@ function AppScreensModal() {
         <Modal.Header bsPrefix="modal-header" closeButton>
           <div className="modal-title">
             <Modal.Title bsPrefix="modal-title">
-              <h4 id="modal-titles">OutlierTracker — App UI</h4>
+              <h4 id="modal-titles">{title} — App UI</h4>
             </Modal.Title>
           </div>
         </Modal.Header>
         <Modal.Body>
-          {VIEWS.map((view) => (
-            <div className="app-screen-group" key={view.label}>
-              <h5 className="app-screen-caption">{view.label}</h5>
-              <p className="app-screen-sub">{view.caption}</p>
-              <Row className="app-screen-row">
-                <Col xs={8} md={9}>
+          <Row>
+            {views.map((view) => (
+              <Col
+                xs={grid ? 6 : 12}
+                md={grid ? 4 : 12}
+                className="app-screen-group"
+                key={view.label}
+              >
+                <h5 className="app-screen-caption">{view.label}</h5>
+                <p className="app-screen-sub">{view.caption}</p>
+                {view.image ? (
                   <img
-                    src={view.desktop}
-                    alt={`${view.label} on desktop`}
-                    className="app-screen-img"                  />
-                </Col>
-                <Col xs={4} md={3}>
-                  <img
-                    src={view.mobile}
-                    alt={`${view.label} on mobile`}
-                    className="app-screen-img app-screen-img--mobile"                  />
-                </Col>
-              </Row>
-            </div>
-          ))}
+                    src={view.image}
+                    alt={view.label}
+                    className="app-screen-img"
+                  />
+                ) : (
+                  <Row className="app-screen-row">
+                    <Col xs={8} md={9}>
+                      <img
+                        src={view.desktop}
+                        alt={`${view.label} on desktop`}
+                        className="app-screen-img"
+                      />
+                    </Col>
+                    <Col xs={4} md={3}>
+                      <img
+                        src={view.mobile}
+                        alt={`${view.label} on mobile`}
+                        className="app-screen-img app-screen-img--mobile"
+                      />
+                    </Col>
+                  </Row>
+                )}
+              </Col>
+            ))}
+          </Row>
         </Modal.Body>
       </Modal>
     </>
   );
 }
+
+AppScreensModal.propTypes = {
+  title: PropTypes.string,
+  views: PropTypes.arrayOf(PropTypes.object),
+  grid: PropTypes.bool,
+};
 
 export default AppScreensModal;

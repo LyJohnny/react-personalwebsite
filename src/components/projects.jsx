@@ -12,10 +12,248 @@ import hackmerced from "../assets/hackmerced.webp";
 import devpost from "../assets/devpost-icon.svg";
 import google from "../assets/google.svg";
 import flyerscan from "../assets/FlyerScan.webp";
+import gymlog from "../assets/gymlog.webp";
+import valotracker from "../assets/valotracker.svg";
+import captureplus from "../assets/captureplus.webp";
+import { GYMLOG_VIEWS, VALOTRACKER_VIEWS, CAPTURE_VIEWS } from "./appScreens";
+
+const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons";
 
 function Projects() {
   return (
     <div className="projectsTab">
+      <Container className="project-container">
+        <Row>
+          <Col className="logo-container" lg="auto">
+            <img
+              src={gymlog}
+              width="100px"
+              alt=""
+              style={{ borderRadius: "22px" }}
+            />
+          </Col>
+          <Col lg>
+            <b style={{ fontSize: "20px" }}> GymLog </b>
+            <p id="date" style={{ fontSize: "12px" }}>
+              {" "}
+              December 2026 - Present{" "}
+            </p>
+            <div className="project-actions">
+              <a
+                className="githubLink"
+                href="https://github.com/LyJohnny/gymlog"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <GitHub fontSize="large" style={{ color: "black" }} /> View on
+                GitHub
+              </a>
+              <AppScreensModal title="GymLog" views={GYMLOG_VIEWS} grid />
+            </div>
+            <p id="project-description">
+              A native iPhone and Apple Watch workout tracker, built to
+              replace a paid app and used every day at the gym. It logs
+              workouts from templates, shows the rest timer on the lock
+              screen, saves to Apple Health, and keeps history, charts,
+              personal records and yearly recaps. Built with Claude Code as
+              the coding agent.
+            </p>
+          </Col>
+        </Row>
+        <Row>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/swift/swift-original.svg`}
+              alt="swift-icon"
+            />
+            Swift
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/apple/apple-original.svg`}
+              alt="apple-icon"
+            />
+            SwiftUI
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/xcode/xcode-original.svg`}
+              alt="xcode-icon"
+            />
+            Xcode
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/git/git-original.svg`}
+              alt="git-icon"
+            />
+            Git
+          </span>
+        </Row>
+      </Container>
+      <Container className="project-container">
+        <Row>
+          <Col className="logo-container" lg="auto">
+            <img
+              src={valotracker}
+              width="100px"
+              alt=""
+              style={{ borderRadius: "22px" }}
+            />
+          </Col>
+          <Col lg>
+            <b style={{ fontSize: "20px" }}> ValoTracker </b>
+            <p id="date" style={{ fontSize: "12px" }}>
+              {" "}
+              September 2026 - October 2026{" "}
+            </p>
+            <div className="project-actions">
+              <a
+                className="githubLink"
+                href="https://github.com/LyJohnny/valotracker-showcase"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <GitHub fontSize="large" style={{ color: "black" }} /> View on
+                GitHub
+              </a>
+              <AppScreensModal title="ValoTracker" views={VALOTRACKER_VIEWS} />
+            </div>
+            <p id="project-description">
+              A Valorant companion app that shows the daily store, match stats
+              and skin collection, and sends a notification when a wishlisted
+              skin is in the shop. It installs on a phone as a Progressive Web
+              App. The repo includes demo data and a guide for running your
+              own copy. Built with Claude Code as the coding agent.
+            </p>
+          </Col>
+        </Row>
+        <Row>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/nextjs/nextjs-original.svg`}
+              alt="nextjs-icon"
+            />
+            Next.js
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/react/react-original.svg`}
+              alt="react-icon"
+            />
+            React
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/typescript/typescript-original.svg`}
+              alt="typescript-icon"
+            />
+            TypeScript
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/supabase/supabase-original.svg`}
+              alt="supabase-icon"
+            />
+            Supabase
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/vercel/vercel-original.svg`}
+              alt="vercel-icon"
+            />
+            Vercel
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/vitest/vitest-original.svg`}
+              alt="vitest-icon"
+            />
+            Vitest
+          </span>
+        </Row>
+      </Container>
+      <Container className="project-container">
+        <Row>
+          <Col className="logo-container" lg="auto">
+            <img
+              src={captureplus}
+              width="100px"
+              alt=""
+              style={{ borderRadius: "22px" }}
+            />
+          </Col>
+          <Col lg>
+            <b style={{ fontSize: "20px" }}> Capture + </b>
+            <p id="date" style={{ fontSize: "12px" }}>
+              {" "}
+              July 2026 - Present{" "}
+            </p>
+            <div className="project-actions">
+              <a
+                className="githubLink"
+                href="https://github.com/LyJohnny/capture-plus"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <GitHub fontSize="large" style={{ color: "black" }} /> View on
+                GitHub
+              </a>
+              <AppScreensModal title="Capture +" views={CAPTURE_VIEWS} />
+            </div>
+            <p id="project-description">
+              A free Mac menu bar app that records the screen, copies
+              screenshots straight to the clipboard, marks them up, and keeps
+              a short clipboard history. Everything stays on the Mac. It is
+              signed and notarized by Apple, and updates itself.
+            </p>
+          </Col>
+        </Row>
+        <Row>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/swift/swift-original.svg`}
+              alt="swift-icon"
+            />
+            Swift
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/apple/apple-original.svg`}
+              alt="apple-icon"
+            />
+            AppKit + SwiftUI
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/xcode/xcode-original.svg`}
+              alt="xcode-icon"
+            />
+            Xcode
+          </span>
+          <span className="tool-container">
+            <img
+              id="tool-icon2"
+              src={`${DEVICON}/git/git-original.svg`}
+              alt="git-icon"
+            />
+            Git
+          </span>
+        </Row>
+      </Container>
       <Container className="project-container">
         <Row>
           <Col className="logo-container" lg="auto">

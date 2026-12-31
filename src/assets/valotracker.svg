@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ValoTracker">
+  <defs>
+    <linearGradient id="solid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5c68"/>
+      <stop offset="1" stop-color="#d92133"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4655" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#ff4655" stop-opacity=".5"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0f1923"/>
+  <path d="M136 106H210L256 214L302 106H376L256 294Z" fill="url(#fade)"/>
+  <path d="M136 218H210L256 326L302 218H376L256 406Z" fill="url(#solid)"/>
+</svg>
