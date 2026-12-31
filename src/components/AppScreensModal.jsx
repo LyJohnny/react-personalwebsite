@@ -6,16 +6,16 @@ import Col from "react-bootstrap/Col";
 import PropTypes from "prop-types";
 import "../styles/Portfolio.scss";
 
-import homeDesktop from "../assets/app-screens/home-desktop.jpg";
-import homeMobile from "../assets/app-screens/home-mobile.jpg";
-import alertsDesktop from "../assets/app-screens/alerts-desktop.jpg";
-import alertsMobile from "../assets/app-screens/alerts-mobile.jpg";
-import watchlistDesktop from "../assets/app-screens/watchlist-desktop.jpg";
-import watchlistMobile from "../assets/app-screens/watchlist-mobile.jpg";
-import productDesktop from "../assets/app-screens/product-desktop.jpg";
-import productMobile from "../assets/app-screens/product-mobile.jpg";
-import alertModalDesktop from "../assets/app-screens/alert-modal-desktop.jpg";
-import alertModalMobile from "../assets/app-screens/alert-modal-mobile.jpg";
+import homeDesktop from "../assets/app-screens/home-desktop.webp";
+import homeMobile from "../assets/app-screens/home-mobile.webp";
+import alertsDesktop from "../assets/app-screens/alerts-desktop.webp";
+import alertsMobile from "../assets/app-screens/alerts-mobile.webp";
+import watchlistDesktop from "../assets/app-screens/watchlist-desktop.webp";
+import watchlistMobile from "../assets/app-screens/watchlist-mobile.webp";
+import productDesktop from "../assets/app-screens/product-desktop.webp";
+import productMobile from "../assets/app-screens/product-mobile.webp";
+import alertModalDesktop from "../assets/app-screens/alert-modal-desktop.webp";
+import alertModalMobile from "../assets/app-screens/alert-modal-mobile.webp";
 
 const VIEWS = [
   {
@@ -23,35 +23,35 @@ const VIEWS = [
     desktop: homeDesktop,
     mobile: homeMobile,
     caption:
-      "Every product and variant, polled in real time, with drop-day status badges.",
+      "Every product with live stock counts, category and status filters, and grid, list or text views.",
   },
   {
     label: "Alerts feed",
     desktop: alertsDesktop,
     mobile: alertsMobile,
     caption:
-      "Push-notified events — restocks, low stock, price changes, sell-outs — filterable by type.",
+      "Restocks, low stock, price changes and sell-outs, filterable by type and size, with the full story beside each one.",
   },
   {
     label: "Watchlist",
     desktop: watchlistDesktop,
     mobile: watchlistMobile,
     caption:
-      "Per-product and per-variant subscriptions, each with independent notify-on flags.",
+      "Watched products with stock by size and color, and what each one notifies about.",
   },
   {
     label: "Product detail",
     desktop: productDesktop,
     mobile: productMobile,
     caption:
-      "Per-size / per-color stock matrix, price-drop history, and drop schedule.",
+      "Photos, stock for every size and color, drop date and size chart.",
   },
   {
     label: "Custom alerts",
     desktop: alertModalDesktop,
     mobile: alertModalMobile,
     caption:
-      "Per-product notification controls — restock, low stock, sold out, discontinued, plus variant-specific alerts.",
+      "Pick exactly which sizes and colors to watch.",
   },
 ];
 
