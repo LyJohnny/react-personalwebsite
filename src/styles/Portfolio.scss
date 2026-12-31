@@ -167,7 +167,13 @@
   -moz-text-fill-color: transparent;
 }
 
-Button#poster-button {
+Button#poster-button,
+button.screens-button {
+  &:focus-visible {
+    outline: 3px solid #1976d2;
+    outline-offset: 3px;
+  }
+
   transition: 500ms;
 
   &:hover {
@@ -345,6 +351,12 @@ Button#poster-button {
   height: auto;
   border-radius: 10px;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+// Keep a whole phone or desktop screen visible without scrolling past it.
+.app-screen-img--single {
+  display: block;
+  width: auto;
+  max-height: 68vh;
 }
 .app-screen-img--mobile {
   border-radius: 14px;

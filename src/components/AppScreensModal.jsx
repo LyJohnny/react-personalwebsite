@@ -55,7 +55,7 @@ const VIEWS = [
   },
 ];
 
-// A view is either a desktop + mobile pair, or a single `image`.
+// A view is either a desktop + mobile pair, or a single `image` (with an optional `maxWidth`).
 // Pass `grid` to lay single images out side by side (phone screenshots).
 function AppScreensModal({ title = "OutlierTracker", views = VIEWS, grid = false }) {
   const [show, setShow] = useState(false);
@@ -63,8 +63,8 @@ function AppScreensModal({ title = "OutlierTracker", views = VIEWS, grid = false
   return (
     <>
       <Button
-        className="projectLink"
-        id="poster-button"
+        className="projectLink screens-button"
+        aria-label={`View App Screenshots: ${title}`}
         onClick={() => setShow(true)}
       >
         View App Screenshots
@@ -72,6 +72,7 @@ function AppScreensModal({ title = "OutlierTracker", views = VIEWS, grid = false
 
       <Modal
         show={show}
+        aria-label={`${title} screenshots`}
         onHide={() => setShow(false)}
         animation={true}
         size="xl"
@@ -100,7 +101,8 @@ function AppScreensModal({ title = "OutlierTracker", views = VIEWS, grid = false
                   <img
                     src={view.image}
                     alt={view.label}
-                    className="app-screen-img"
+                    className="app-screen-img app-screen-img--single"
+                    style={{ maxWidth: `min(100%, ${view.maxWidth ?? 9999}px)` }}
                   />
                 ) : (
                   <Row className="app-screen-row">

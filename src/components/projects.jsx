@@ -55,7 +55,7 @@ function Projects() {
               replace a paid app and used every day at the gym. It logs
               workouts from templates, shows the rest timer on the lock
               screen, saves to Apple Health, and keeps history, charts,
-              personal records and yearly recaps. Built with Claude Code as
+              personal records and weekly, monthly and yearly recaps. Built with Claude Code as
               the coding agent.
             </p>
           </Col>
@@ -215,7 +215,8 @@ function Projects() {
               A free Mac menu bar app that records the screen, copies
               screenshots straight to the clipboard, marks them up, and keeps
               a short clipboard history. Everything stays on the Mac. It is
-              signed and notarized by Apple, and updates itself.
+              signed and notarized by Apple, and updates itself. Built with Claude Code as the coding
+              agent.
             </p>
           </Col>
         </Row>
