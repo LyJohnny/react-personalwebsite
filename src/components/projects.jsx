@@ -382,16 +382,8 @@ function Projects() {
               January 2023 - May 2023{" "}
             </p>
             <a
-              className="githubLink"
-              href="https://github.com/LyJohnny/FlyerScan"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <GitHub fontSize="large" style={{ color: "black" }} /> View on
-              GitHub
-            </a>
-            <a
               className="figmaLink"
+              style={{ marginLeft: 0 }}
               href="https://www.figma.com/file/sUUVQxGneejPU5kFZnObCc/FlyerScan?type=design&node-id=2%3A3&t=hCf43QzO486JfDMb-1"
               target="_blank"
               rel="noreferrer"
